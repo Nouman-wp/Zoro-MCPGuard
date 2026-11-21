@@ -1299,7 +1299,8 @@ Zoro builds on these projects and services:
 | --- | --- |
 | Live application | https://zoro-mcp-guard.vercel.app/ |
 | Repository | https://github.com/Nouman-wp/Zoro-MCPGuard |
-| Documentation | https://zoro-mcp-guard.vercel.app/docs |
+|Offcampus code |TRCSCX
+| Documentation  https://zoro-mcp-guard.vercel.app/docs |
 | Backend health | https://zoro-backend-r4qd.onrender.com/healthz |
 | Decision log | [`DECISIONS.md`](DECISIONS.md) |
 | Design blueprint | [`docs/design/README.md`](docs/design/README.md) |
